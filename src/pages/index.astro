@@ -1,0 +1,5 @@
+---
+import '../style.css';
+import {categories} from '../catalog';
+---
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>بازارنو | فروشگاه نمایشی</title></head><body><a class="skip" href="#content">رفتن به محتوا</a><header><div class="top"><a class="brand" href="#/">بازارنو<span>●</span></a><form id="search" role="search"><input type="search" name="q" aria-label="جستجوی کالا" placeholder="دنبال چه کالایی می‌گردید؟"/><button>جستجو</button></form><a href="#/account">حساب من</a><a href="#/cart">سبد خرید <b id="count">۰</b></a></div><nav><a href="#/catalog">همه کالاها</a><a href="#/deals">شگفت‌انگیزها</a>{categories.map((c,i)=><a href={'#/category/'+i}>{c}</a>)}</nav></header><main id="content" tabindex="-1"></main><p id="notice" role="status"></p><footer><div><b class="brand">بازارنو</b><p>نمونه مستقل فروشگاه اینترنتی با کالاها و سفارش‌های آزمایشی</p></div><a href="#/help">راهنمای خرید</a><a href="#/favorites">علاقه‌مندی‌ها</a><a href="#/orders">سفارش‌های من</a></footer><script>import '../shop.js';</script></body></html>
