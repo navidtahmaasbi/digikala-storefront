@@ -13,3 +13,8 @@ const rows=[
 ['کتاب دنیای نجوم','📚',4,320000,0,'چاپ رنگی · جلد نرم'],
 ['عسل طبیعی','🍯',5,285000,0,'۵۰۰ گرم · ظرف شیشه‌ای']];
 export const products=rows.map(([name,icon,cat,price,discount,spec],i)=>({id:i+1,name,icon,cat,price,discount,spec,sale:Math.round(price*(100-discount)/100)}));
+
+const photoIds=['90352943445554fc6016dbdd02accb476a88a963_1642516169', '09508a2004926ab6ba5c1e7598e5428ac52ff729_1787419336', '0ea0cf5539d73e21fb5e6b832161810a97aa5cff_1652529184', 'ff3019786ab1eca8accccfea960db1496d827539_1754924718', '01954c575736d9636a7de7de80d76613096762d4_1657972706', '34d7fc11d7759f91d47c9f1e182410ffc25ae974_1796219229', '8e14191f21d342bd40ee518865bda3498342c1fe_1744660962'];
+products.forEach((p,i)=>{p.image="https://dkstatics-public.digikala.com/digikala-products/"+photoIds[i%photoIds.length]+".jpg?x-oss-process=image/resize,m_lfit,h_400,w_400";});
+products.forEach((p,i)=>{p.name=['اپیلاتور فیلیپس مدل BRE710', 'ساندبار بی\u200cسیم شیائومی مدل 2.0ch', 'سرویس پخت و پز زرساب مدل چیلی', 'اره عمودبر وی تولز مدل VT1105', 'صندلی خودرو کودک دلیجان مدل الیت', 'بارانی زنانه السانا مدل هیرو', 'اسکوتر برقی ویند هورس مدل C3'][i%7];p.spec="مشخصات و قیمت‌های نمایشی برای بازسازی رابط کاربری";});
+products.forEach((p,i)=>{p.cat=[0,0,1,3,1,2,3][i%7];});
